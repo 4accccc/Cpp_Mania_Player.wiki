@@ -198,9 +198,9 @@ Game.h
 
 Game.cpp (in order of appearance)
   ├─ #include "XxxParser.h"
-  ├─ bool isXxx = ...                          (format detection, ~line 644)
+  ├─ bool isXxx = ...                          (format detection)
   ├─ XxxParser::parse(actualPath, beatmap)     (load path 1)
-  ├─ bool isXxx = ...                          (format detection, ~line 1470)
+  ├─ bool isXxx = ...                          (format detection)
   ├─ XxxParser::parse(actualPath, beatmap)     (load path 2)
   ├─ sourceLabel = "XXX"                       (song select source label)
   ├─ Generate Video: ext == ".xxx"             (video generation)
@@ -410,9 +410,9 @@ Game.h
 
 Game.cpp（按出现顺序）
   ├─ #include "XxxParser.h"
-  ├─ bool isXxx = ...                          (格式检测，约 line 644)
+  ├─ bool isXxx = ...                          (格式检测)
   ├─ XxxParser::parse(actualPath, beatmap)     (加载路径 1)
-  ├─ bool isXxx = ...                          (格式检测，约 line 1470)
+  ├─ bool isXxx = ...                          (格式检测)
   ├─ XxxParser::parse(actualPath, beatmap)     (加载路径 2)
   ├─ sourceLabel = "XXX"                       (选歌界面来源标签)
   ├─ Generate Video: ext == ".xxx"             (视频生成)
